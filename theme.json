@@ -1,0 +1,136 @@
+{
+  "art": {
+    "glass": {
+      "blur": 36.0,
+      "gap": 10,
+      "highlight": "#ffffff14",
+      "opacity": 0.55,
+      "radius": 0.5,
+      "surfaces": [
+        "rail",
+        "sidebar",
+        "chat",
+        "members",
+        "account"
+      ]
+    },
+    "surfaces": {
+      "window": [
+        {
+          "dim": 0.3,
+          "fit": "cover",
+          "image": "art/picture.jpg"
+        }
+      ]
+    }
+  },
+  "authors": [],
+  "description": "Made with Yapfast's theme creator.",
+  "id": "local.creator.draft",
+  "license": "CC0-1.0 AND OFL-1.1",
+  "name": "iris cool theme wooho",
+  "preview": [],
+  "shape": {
+    "actions": {
+      "radius": 0.5
+    },
+    "avatar": {
+      "radius": 3.0
+    },
+    "button": {
+      "radius": 0.5
+    },
+    "card": {
+      "radius": 0.5
+    },
+    "chip": {
+      "radius": 0.5
+    },
+    "code": {
+      "radius": 0.0
+    },
+    "composer": {
+      "radius": 0.5
+    },
+    "dialog": {
+      "radius": 0.5
+    },
+    "embed": {
+      "radius": 0.0
+    },
+    "field": {
+      "radius": 0.5
+    },
+    "menu": {
+      "radius": 0.5
+    },
+    "message": {
+      "radius": 0.0
+    },
+    "radii": {
+      "large": 0.5,
+      "medium": 0.5,
+      "small": 0.0
+    },
+    "rail-icon": {
+      "radius": 1.0
+    },
+    "tile": {
+      "radius": 0.5
+    },
+    "tooltip": {
+      "radius": 0.5
+    }
+  },
+  "source": "",
+  "theme_api": 1,
+  "variants": {
+    "dark": {
+      "base": "yap",
+      "colours": {
+        "accent": "#ffffff",
+        "accent-hover": "#fffafa",
+        "accent-soft": "#78a1ff26",
+        "accent-text": "#ffffff",
+        "account": "#0c111f",
+        "actions": "#212635",
+        "active": "#2a2f3d",
+        "avatar": "#737a8d",
+        "button-default": "#323643",
+        "button-default-hover": "#3b3f4d",
+        "chat": "#191d2c",
+        "code": "#0c111f",
+        "composer": "#252a38",
+        "edge": "#040613",
+        "embed": "#111524",
+        "faint": "#616369",
+        "field": "#252a38",
+        "hover": "#ffffff14",
+        "line": "#2d3241",
+        "link": "#ffffff",
+        "live": "#3ecf7e",
+        "loud": "#ff8c42",
+        "menu": "#212635",
+        "muted": "#a5a7ae",
+        "on-accent": "#000000",
+        "outline": "#2d3241",
+        "outline-chat": "#2d3241",
+        "outline-field": "#2d3241",
+        "overlay": "#ffffff",
+        "panel": "#0c111f",
+        "rail": "#0b101e",
+        "raised": "#212635",
+        "reply-spine": "#4f525d",
+        "row-hover": "#ffffff0f",
+        "secondary": "#c1c4cb",
+        "shimmer": "#ffffff10",
+        "sidebar": "#111524",
+        "stage": "#191d2c",
+        "sunken": "#070a18",
+        "text": "#edf0f7",
+        "tooltip": "#040613"
+      }
+    }
+  },
+  "version": "1.0.0"
+}
